@@ -1,5 +1,5 @@
 ---
-title: Our Terraform Code Kept Growing With Every Request: Here's How `for_each` and `moved` Solved It
+title: "Our Terraform Code Kept Growing With Every Request: Here's How `for_each` and `moved` Solved It"
 published: false
 description: 'practical use case of terraform moved block and for_each meta argument'
 tags: 'aws, terraform, devops, letuscloud'
