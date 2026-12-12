@@ -1,7 +1,7 @@
 ---
-title: Terraform Terminologies Explained for Beginners with AWS Examples
+title: Our Terraform Code Kept Growing With Every Request: Here's How `for_each` and `moved` Solved It
 published: false
-description: 'Learn Terraform terminologies in simple words: blocks, providers, resources, variables, modules and state, with AWS examples'
+description: 'practical use case of terraform moved block and for_each meta argument'
 tags: 'aws, terraform, devops, letuscloud'
 cover_image: ./assets/04-tf-moved-block/00-tf-moved-block-1000x420-dev.png
 canonical_url: null
