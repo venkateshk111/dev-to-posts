@@ -8,8 +8,6 @@ canonical_url: null
 id: 5249747
 ---
 
-# Our Terraform Code Kept Growing With Every Request: Here's How `for_each` and `moved` Solved It
-
 *How we stopped our Terraform code from growing with every application team request, and migrated existing resources into `for_each` without touching a single byte of data in AWS.*
 
 ---
