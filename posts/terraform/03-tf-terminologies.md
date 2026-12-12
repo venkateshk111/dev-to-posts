@@ -6,6 +6,7 @@ tags: 'aws, terraform, devops, letuscloud'
 cover_image: ./assets/03-tf-terminologies/00-tf-terminologies-1000x420-dev.png
 canonical_url: null
 id: 5048677
+date: '2026-11-17T09:28:27Z'
 ---
 
 ## Introduction

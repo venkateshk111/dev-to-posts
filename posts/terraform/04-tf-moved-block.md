@@ -5,6 +5,7 @@ description: 'Learn Terraform terminologies in simple words: blocks, providers, 
 tags: 'aws, terraform, devops, letuscloud'
 cover_image: ./assets/04-tf-moved-block/00-tf-moved-block-1000x420-dev.png
 canonical_url: null
+id: 5249747
 ---
 
 # Our Terraform Code Kept Growing With Every Request: Here's How `for_each` and `moved` Solved It
