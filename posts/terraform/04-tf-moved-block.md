@@ -8,7 +8,7 @@ canonical_url: null
 id: 5249747
 ---
 
-*How we stopped our Terraform code from growing with every application team request, and migrated existing resources into `for_each` without touching a single byte of data in AWS.*
+*How we stopped our Terraform code from growing with every application team request, and used `for_each` and `moved` blocks to migrate existing resources without touching a single byte of data in AWS*
 
 ---
 
