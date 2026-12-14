@@ -1,6 +1,6 @@
 ---
 title: Terraform Meta Argument Count
-published: false
+published: true
 description: Meta Arguments
 tags: 'terraform, metaargument, count'
 cover_image: ./assets/01-tf-meta-argument-count/00-aws-site-to-site-vpn-architecture-1000x420-devto.png

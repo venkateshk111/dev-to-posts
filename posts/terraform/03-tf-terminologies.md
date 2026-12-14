@@ -1,6 +1,6 @@
 ---
 title: Terraform Terminologies Explained for Beginners with AWS Examples
-published: false
+published: true
 description: 'Learn Terraform terminologies in simple words: blocks, providers, resources, variables, modules and state, with AWS examples'
 tags: 'aws, terraform, devops, letuscloud'
 cover_image: ./assets/03-tf-terminologies/00-tf-terminologies-1000x420-dev.png
