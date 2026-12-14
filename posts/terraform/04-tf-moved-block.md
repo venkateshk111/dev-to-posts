@@ -5,6 +5,7 @@ description: practical use case of terraform moved block and for_each meta argum
 tags: 'aws, terraform, devops, letuscloud'
 cover_image: ./assets/04-tf-moved-block/00-tf-moved-block-1000x420-dev.png
 canonical_url: null
+id: 5259475
 ---
 
 *How we stopped our Terraform code from growing with every application team request, and used `for_each` and `moved` blocks to migrate existing resources without touching a single byte of data in AWS*
