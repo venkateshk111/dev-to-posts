@@ -6,6 +6,7 @@ tags: 'terraform, metaargument, count'
 cover_image: ./assets/01-tf-meta-argument-count/00-aws-site-to-site-vpn-architecture-1000x420-devto.png
 canonical_url: null
 id: 2155472
+date: '2026-12-14T06:16:49Z'
 ---
 
 # Terraform Meta Argument: Count
